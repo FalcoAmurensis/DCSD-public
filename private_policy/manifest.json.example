@@ -1,0 +1,6 @@
+{
+  "format_version": 1,
+  "files": {
+    "runtime/provider.py": "<SHA-256 of the module defining start_browser() and start_desktop()>"
+  }
+}
